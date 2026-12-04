@@ -24,6 +24,7 @@ An editor with live preview helps: [Frescobaldi](https://frescobaldi.org) (free)
 ## Scores
 | Piece | Source |
 |---|---|
+| Chopin, Nocturne Op. 9 No. 1 | Mutopia #582 (CC BY-SA 2.5, adapted under 3.0) |
 | Chopin, Nocturne Op. 9 No. 2 | Mutopia #1590 (CC BY-SA 3.0) |
 
 ## License
