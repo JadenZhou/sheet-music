@@ -25,6 +25,7 @@ An editor with live preview helps: [Frescobaldi](https://frescobaldi.org) (free)
 | Piece | Source |
 |---|---|
 | Chopin, Nocturne Op. 9 No. 2 | Mutopia #1590 (CC BY-SA 3.0) |
+| Chopin, Étude Op. 25 No. 11 ("Winter Wind") | [Knute Snortum, 2023](https://github.com/ksnortum/chopin-opus-25) (CC BY-SA 4.0, so this score is 4.0 too) |
 
 ## License
 - **Code** (`src/`, `bin/`, `tests/`, `style/`, CI): [MIT](LICENSE).
@@ -32,5 +33,8 @@ An editor with live preview helps: [Frescobaldi](https://frescobaldi.org) (free)
   from Mutopia editions under that license, so share-alike applies: copies and
   modified versions must keep the credits and the same license. Each score's `source`
   and `license` header fields say where it came from (printed with `bin/score --share`).
+  Exception: the Op. 25 No. 11 étude (`scores/chopin-op25-11.ly`, `sources/chopin-op25-11/`)
+  is adapted from a [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) engraving,
+  and share-alike doesn't allow moving 4.0 back to 3.0, so it stays under CC BY-SA 4.0.
 
 How we work together: `CONTRIBUTING.md`. Project rules (also read by Claude Code): `CLAUDE.md`. Planned features: `ROADMAP.md`. Big decisions: `docs/decisions/`.
